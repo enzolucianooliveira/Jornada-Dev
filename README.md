@@ -9,7 +9,6 @@
 
 ## Onde quero estar (14/02/2027):
 - Escrever códigos por conta própria, e usar a IA somente como ferramenta, e não como um terceiro para escrever meus códigos.
-- Ter a confiança para começar a escrever os códigos sem travar só porque não sei como começar.
-- Resolver desafios do Leetcode mais tranquilamente.
+- Resolver 3 problemas fáceis do LeetCode por semana sem IA.
 - Transformar o ato de codar em algo que eu me divirto mais do que faço só por dinheiro ou carreira.
 - Conseguir mandar pelo menos 10 candidaturas de estágio ou júnior por semana, com esse projeto e outros no currículo. 
